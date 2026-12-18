@@ -21,15 +21,13 @@ I build native iOS applications, AI/LLM-integrated products, and full-stack web 
 | :--- | :--- | :--- | :--- |
 | **Business (iOS Life & Business OS)** | Native iOS workspace unifying time-blocking, task management, HealthKit, Live Activities, and multimodal AI macro tracking. | SwiftUI, SwiftData, HealthKit, WidgetKit, ActivityKit, AppIntents, Supabase | Private · TestFlight |
 | **[Spatial Reasoning Benchmark (TR/EN)](https://github.com/y4nusemre/sec401-spatial-reasoning-tr-en)** | Evaluation and reporting suite measuring Gemini API and local Ollama models on Turkish, English, and distractor spatial reasoning tasks. | Python, Gemini API, Ollama | Public |
+| **[TabNet Tabular ML Pipeline](https://github.com/umitduran03/datascience)** | End-to-end tabular ML pipeline for 30-day hospital readmission prediction with MICE imputation, SMOTE vs. CTGAN, and GBDT/TabNet benchmarking. | Python, PyTorch, TabNet, XGBoost, LightGBM | Public · Collaborator |
+| **[doddy-todo](https://github.com/yusufserhatdurmus-collab/doddy-todo)** | Collaborative software engineering task management web application built as a team project. | React, Vite, JavaScript | Public · Team Project |
 | **[Safe Oven (Smart Kitchen Safety)](https://github.com/y4nusemre/safe-oven)** | ESP32 gas (LPG/CO), temperature, and flame monitoring prototype with local alarms and Twilio SMS emergency alerts. | ESP32, C++ / Arduino, Sensors, Twilio API | Public |
 | **Sahibinden Eksper & Opportunity Analyzer** | Manifest V3 Chrome extension that parses used-car listings in real time and generates deal and inspection insights via Gemini API. | JavaScript, Chrome MV3, Gemini API | Prototype |
 | **Visclo** | Digital wardrobe and outfit planning web application prototype. | Next.js, Tailwind CSS, Supabase, Firebase | Private · Prototype |
 | **QR Forge** | AI-assisted artistic QR code generator prototype designed for global use. | Next.js, ControlNet, Firebase | Prototype |
-
-#### Academic & Collaborative Projects
-- **[TabNet Tabular ML Pipeline](https://github.com/umitduran03/datascience)** — End-to-end tabular modeling pipeline and performance comparison across TabNet and GBDT baselines.
-- **[doddy-todo](https://github.com/yusufserhatdurmus-collab/doddy-todo)** — Collaborative software engineering task management project.
-- **Haptic Compass (IoT)** — ESP32 & Time-of-Flight sensor wearable navigation prototype.
+| **Haptic Compass (IoT)** | Wearable navigation prototype using ESP32 and Time-of-Flight (ToF) distance sensors for haptic directional guidance. | ESP32, Time-of-Flight Sensors, C++ | Hardware Prototype |
 
 ---
 
